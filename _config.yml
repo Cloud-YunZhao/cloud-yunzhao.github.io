@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "赵昀"
   avatar           : "bio-photo.jpeg"
-  bio              : "If it can’t be grown, it must be mined!" 
-  location         : "82359401@qq.com"
-  employer         : "湖北兴发化工集团股份有限公司"
+  bio              : "邮箱：82359401@qq.com"  
+  location         : 
+  employer         : 
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : #"http://yourfullgooglescholarurl.com"
   email            : 
